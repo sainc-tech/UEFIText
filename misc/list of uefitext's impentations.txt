@@ -1,0 +1,42 @@
+Heres better stuff thats gonna happen in future times. when my linux distro is set:
+
+- Better Boot screen bc it sucks.
+- sandbox stuff to add.
+- bad apple in fullscreen
+- ball simulation that u can hold via press on cursor
+- want to make converter from modern image format to UEFIText's version of a image (uefi is limited so it comes at os side that will support windows and linux.)
+- maxwell cat meme on a window or fullscreen
+- new theme based on BeOS and change layout to BeOS feel!
+- add picture wallpaper WITH ZERO LAG! AND BLOCK THE PATTERNS VIA A variable via if statement!
+- make a welcome center via a stickman animation i maked myself
+- remove the animated option AND hide it behind a easter egg in web type browser
+- ADD SCREENSAVERS!!!!!!! 3d pipes aurora 3d text hope it gets zero lag and update THE animated part not the no-animated parts! balls lattice flux flying windows flying linux flying macos matrix (cloned version of terminal matrix but remove the 32 color matrix title) plasma windows maze and add 5min 10min 15min 20min 25mins 30min 35 min 40min 45min or custom amount box and never options its a lot eh?
+- finally add a switch between time or fps counter
+- add the original text editor THEMES SEPERATELY and its about box
+- make the software better bc the original ones suck and have crappy bugs ._. AND remove duplicates
+- more common apps that people use like pinball, svg-compatible image editor if svg image opened then open the editor, minesweeper, office suite based on liberoffice, wierdly an installer to install a partition to.... IF possible!, good documentation, better settings! etc etc.
+- STRICT size limit for uefitext itself is 10 MB!
+- web-like browser be the goal or by goal a browser like card-search.com!
+thats it!
+
+done
+- Window compositor and window z-order fix.
+- Pong AI improvement.
+- Software Store fixes.
+- Maximized-window lag fix.
+- Shell poweroff and reboot commands.
+- Matrix effect in Shell and TextTerm, with 32 colors.
+- Extra startup animation frames.
+- TexLag graphics commands: WINDOW, TITLE, BACKGROUND, TEXT, RECT, CIRCLE, CLEAR, WAIT, LINE, and ELLIPSE.
+- TexLag syntax highlighting.
+- Native HDA and PIT speaker audio.
+- File Manager Open behavior separation.
+
+not done bc fk myself
+- BeOS-style desktop layout and Deskbar.
+- TexLag ball physics and holding shapes with the cursor.
+- Desktop background repaint after fullscreen terminal programs exit.
+- Further stability and cleanup work.
+
+
+IM DONE SO BYE!!!! but u can fork and mess with it since i removed the gpl 3 license so bye!!!

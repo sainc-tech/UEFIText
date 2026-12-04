@@ -25,6 +25,7 @@
   gEfiLoadedImageProtocolGuid
   gEfiAbsolutePointerProtocolGuid
   gEfiBlockIoProtocolGuid
+  gEfiPciIoProtocolGuid
 
 
 [Guids]
