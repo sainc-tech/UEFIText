@@ -1,0 +1,10 @@
+Build/
+*.log
+*.tmp
+*.o
+*.obj
+*.pdb
+*.dll
+*.efi
+BadApple.bap
+BadApple.wav
