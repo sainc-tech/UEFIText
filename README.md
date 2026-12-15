@@ -39,8 +39,8 @@ rm -rf ~/edk2/Build/UEFIText && cd ~/edk2 && source edksetup.sh # I do edk2 at h
 build -p UEFITextPkg/UEFITextPkg.dsc -a X64 -t GCC -b DEBUG -c # or RELEASE if u want to.
 ```
 
-# How to make a video
-I made a python script for this theres 1 format:
+# How to make a video?
+I made a python script for this in the misc folder theres 1 format:
 BAP and WAV for audio
 Unlike a MP4 (8 MB) for a 20 min 480p video, Bap is just raw frames which gets rid of compression. Therefore, INFLATNG IT to 300MBS! So, I recommend using a around 20 min video for mono and 3 min for color. why???? look at the FAQ to find out!
 
