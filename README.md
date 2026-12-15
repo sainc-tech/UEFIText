@@ -4,7 +4,7 @@ This is a project i made when i get insanely bored in a way i uefi'd myselfed! i
 [![YouTube](https://img.shields.io/badge/YouTube-SA.inc-red?logo=youtube)](https://youtube.com/@sainccool123) ![Made in UEFI C](https://img.shields.io/badge/Made_in-UEFI_C-orange)
 ![Status](https://img.shields.io/badge/Status-Discontinued-red)
 
-[UEFIText in gimp.](uefitext icon.png)
+![UEFIText in gimp.](misc/uefitext icon.png)
 
 This is my project that i was working on it has useful apps and it looks like an os! it took me around 4 months (for new features and EVEN THE .ttf font!) for making this!!
 
@@ -33,19 +33,32 @@ A werid STORY: I was thinking about what program to make but i only knew 2 langu
 16. **cat**
 
 
-### And more! bc i dont want a full list ._.
-
-U CAN LOOK AT THE CODE ALSO!!!!!! so theres no issue ;D
-
-### EDK2 setup
-U do need to set it up yourself ._. sry...
-BUT u need to create the folder UEFITextPkg then git clone the repo but it uses the same layout so no setup is needed oh well....
-
-
 ## Build is
 ```bash
 rm -rf ~/edk2/Build/UEFIText && cd ~/edk2 && source edksetup.sh # I do edk2 at home dir thats why it has the tilde ~ symbol!
 build -p UEFITextPkg/UEFITextPkg.dsc -a X64 -t GCC -b DEBUG -c # or RELEASE if u want to.
 ```
+
+# How to make a video
+I made a python script for this theres 1 format:
+BAP and WAV for audio
+Unlike a MP4 (8 MB) for a 20 min 480p video, Bap is just raw frames which gets rid of compression. Therefore, INFLATNG IT to 300MBS! So, I recommend using a around 20 min video for mono and 3 min for color. why???? look at the FAQ to find out!
+
+### EDK2 setup
+U do need to set it up yourself ._. sry...
+BUT u need to create the folder UEFITextPkg then git clone the repo then source edksetup.sh then make -C BaseTools 'but it uses the same layout so no setup is needed oh well....'
+
+# FAQ
+### Why is .bap format huge than a single MP4 video?
+Basically, no compression bc UEFI doesnt support compression so 1bit mono is around 20min and 16bit color is 3min. Mainly because 1bit is only black and white and 16bit color is 16 bits of color therefore inflating the size by around 2-3.5x the size. Thats why!
+
+### WHY is limit higher than an normal OS?
+Simple, its just UEFI doesnt manage memory unlike winslop (F**K U MICROSLOP) or linux and the firmware,GOP and other stuff in UEFI and UEFIText are used so finding unused memory is harder plus the video is loaded in RAM so i limited it to 1gb for stability!
+
+### Why is it so slow when i move a window?
+Moving it just redraws the window which makes it slow as crap and i tried my craping best to optimize it as shown by the frame test i did!
+
+### why is the project archived?
+well after i took a lot of time into this i did most of my changes privately and when i done all of the changes i need i push it via git! so thats why i archived it but u can mess with it!!!!!
 
 ok now what? hmmmmmmmm.......
