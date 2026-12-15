@@ -4,7 +4,7 @@ This is a project i made when i get insanely bored in a way i uefi'd myselfed! i
 [![YouTube](https://img.shields.io/badge/YouTube-SA.inc-red?logo=youtube)](https://youtube.com/@sainccool123) ![Made in UEFI C](https://img.shields.io/badge/Made_in-UEFI_C-orange)
 ![Status](https://img.shields.io/badge/Status-Discontinued-red)
 
-![UEFIText in gimp.](uefitext icon.png)
+![UEFIText in gimp](misc/uefitext-icon.png)
 
 This is my project that i was working on it has useful apps and it looks like an os! it took me around 4 months (for new features and EVEN THE .ttf font!) for making this!!
 
