@@ -1,5 +1,5 @@
 # Welcome to UEFIText!
-This is a project i made when i get insanely bored in a way i uefi'd myselfed! its in one file bc why not ._. oops. look at history of uefitext for this! obv i loved to continue this insane project so i contiuned it in rust named "UEFIText-in-RUST" ofc im sa.inc im insane! ofc its ded by now but u can mess with it its *"powerful"* or *"simple"* never forget it if u see this
+This is a project i made when i get insanely bored in a way i uefi'd myselfed! its in one file bc why not ._. oops. look at history of uefitext for this! obv i loved to continue this insane project so i contiuned it in rust named "UEFIText-in-RUST" ofc im sa.inc im insane! ofc its ded by now but u can mess with it its *"powerful"* or *"simple"* tools. never forget it if u see this repo
 
 [![YouTube](https://img.shields.io/badge/YouTube-SA.inc-red?logo=youtube)](https://youtube.com/@sainccool123) ![Made in UEFI C](https://img.shields.io/badge/Made_in-UEFI_C-orange)
 ![Status](https://img.shields.io/badge/Status-Discontinued-red)
@@ -7,7 +7,6 @@ This is a project i made when i get insanely bored in a way i uefi'd myselfed! i
 [UEFIText in gimp.](uefitext icon.png)
 
 This is my project that i was working on it has useful apps and it looks like an os! it took me around 4 months (for new features and EVEN THE .ttf font!) for making this!!
-[![YouTube](https://img.shields.io/badge/YouTube-SA.inc-red?logo=youtube)](https://youtube.com/@sainccool123) ![Made in UEFI C](https://img.shields.io/badge/Made_in-UEFI_C-green)
 
 ## History of UEFIText
 UEFIText existed as a TEXT EDITOR ONLY PROJECT WITH A GUI VIA UEFI's GOP services but when i saw file edit view bar on top it gave me an idea: *why not make a taskbar based environment in UEFI?* and a few builds later i did!
